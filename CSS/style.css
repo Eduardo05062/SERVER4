@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #696969;
+    color: white;
+}
+
+.container-cabecalho {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(0, 0, 0);
+}
+
+.container-cabecalho h3 {
+    font-weight: 600;
+    font-size: 32px;
+    color: rgb(190, 190, 190);
+}
+
+.container-navegacao {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(87, 0, 0);
+}
+
+.container-navegacao a {
+    font-size: 24px;
+    margin: 0 50px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+.container-navegacao a:hover {
+    color: rgb(255, 38, 0);
+}
+
+.container-info, .container-servicos {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.servico, article, .sagrada, ul {
+    margin: 40px auto;
+    background-color: rgb(202, 202, 202);
+    width: 70%;
+    padding: 40px;
+    border-radius: 10px;
+    color: black;
+}
+
+.servico, article {
+    text-align: center;
+}
+
+.sagrada {
+    text-align: justify;
+    line-height: 28px;
+}
+
+ul, ol {
+    list-style-position: inside;
+    text-align: left;
+}
+
+li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.servico-texto, article h3, .sagrada h3 {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 19px;
+    font-weight: bolder;
+    color: #000000;
+}
+
+article h3, .container-servicos h1, .text-center {
+    color: rgb(87, 0, 0);
+    margin-bottom: 20px;
+}
+
+.text-center {
+    text-align: center;
+    font-size: 36px;
+}
+
+.corpo-erro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container-erro {
+    background-color: rgb(202, 202, 202);
+    padding: 50px;
+    border-radius: 15px;
+    text-align: center;
+    width: 600px;
+    color: black;
+}
+
+.titulo-erro {
+    font-size: 80px;
+    color: rgb(87, 0, 0);
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.robo-img {
+    width: 250px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.container-erro h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.container-erro .container-navegacao {
+    background-color: transparent;
+}
+
+.container-erro .container-navegacao a {
+    background-color: rgb(87, 0, 0);
+    padding: 15px 30px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+footer {
+    text-align: center;
+    padding: 60px;
+    background-color: #1f0202;
+    color: gray;
+    font-size: 16px;
+}
+
+footer p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+s {
+    color: rgb(255, 38, 0);
+}
